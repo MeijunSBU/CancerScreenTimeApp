@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_700">#00796B</color>
+    <color name="teal_200">#80CBC4</color>
+    <color name="resultGreen">#43A047</color>
+    <color name="resultYellow">#FFF176</color>
+    <color name="resultBlue">#29B6F6</color>
+    <color name="resultPurple">#8E24AA</color>
+    <color name="resultRed">#E53935</color>
+    <!-- Add the missing material and basic colors below -->
+    <color name="purple_200">#BB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

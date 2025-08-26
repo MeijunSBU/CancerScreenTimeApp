@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FAFAFA"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/header_title"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="@color/teal_700"
+            android:textColor="@android:color/white"
+            android:padding="20dp"
+            android:layout_marginBottom="20dp"
+            android:elevation="4dp"
+            android:letterSpacing="0.05"
+            android:shadowColor="#66000000"
+            android:shadowDx="1"
+            android:shadowDy="1"
+            android:shadowRadius="2" />
+
+        <!-- Input Parameters Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardElevation="3dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@android:color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/input_parameters"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/teal_700"
+                    android:layout_marginBottom="12dp" />
+
+                <!-- Cancer Site -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cancer_site"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="7dp" />
+
+                <Spinner
+                    android:id="@+id/spinnerCancerSite"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="14dp"
+                    android:backgroundTint="@color/teal_200" />
+
+                <!-- Cancer Risk -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/cancer_risk_label"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="7dp" />
+
+                <SeekBar
+                    android:id="@+id/seekBarRisk"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:max="4"
+                    android:progress="2"
+                    android:layout_marginBottom="7dp"
+                    android:thumbTint="@color/teal_700"
+                    android:progressTint="@color/teal_200" />
+
+                <TextView
+                    android:id="@+id/textRiskValue"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/risk_level_3"
+                    android:textSize="13sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="14dp"
+                    android:textColor="@android:color/darker_gray" />
+
+                <!-- Gender -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/gender"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="7dp" />
+
+                <RadioGroup
+                    android:id="@+id/radioGroupGender"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:layout_marginBottom="14dp">
+
+                    <RadioButton
+                        android:id="@+id/radioMale"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/male"
+                        android:buttonTint="@color/teal_700" />
+
+                    <RadioButton
+                        android:id="@+id/radioFemale"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/female"
+                        android:checked="true"
+                        android:buttonTint="@color/teal_700" />
+
+                </RadioGroup>
+
+                <!-- Current Age -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/current_age"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="7dp" />
+
+                <EditText
+                    android:id="@+id/editTextAge"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:text="45.0"
+                    android:hint="@string/hint_enter_age"
+                    android:autofillHints="username"
+                    android:layout_marginBottom="14dp"
+                    android:background="@drawable/edittext_bg"
+                    android:padding="10dp" />
+
+                <!-- Incidence Probability -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/target_incidence_probability"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="7dp" />
+
+                <EditText
+                    android:id="@+id/editTextProbability"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:inputType="numberDecimal"
+                    android:text="0.15"
+                    android:hint="@string/hint_enter_probability"
+                    android:autofillHints="username"
+                    android:layout_marginBottom="18dp"
+                    android:background="@drawable/edittext_bg"
+                    android:padding="10dp" />
+
+                <!-- Calculate Button -->
+                <Button
+                    android:id="@+id/buttonCalculate"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:text="@string/calculate_optimal_screening_age"
+                    android:textSize="17sp"
+                    android:backgroundTint="@color/teal_700"
+                    android:textColor="@android:color/white"
+                    android:fontFamily="sans-serif-medium"
+                    android:elevation="3dp"
+                    android:layout_marginTop="6dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Results Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardElevation="3dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@android:color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/results"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/teal_700"
+                    android:layout_marginBottom="14dp" />
+
+                <TextView
+                    android:id="@+id/textFirstExamAge"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/first_exam_age_placeholder"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:background="@color/resultGreen"
+                    android:textColor="@android:color/white"
+                    android:padding="14dp"
+                    android:layout_marginBottom="7dp"
+                    android:elevation="2dp" />
+
+                <TextView
+                    android:id="@+id/textOverdiagnosis"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/overdiagnosis_probability_placeholder"
+                    android:textSize="15sp"
+                    android:background="@color/resultYellow"
+                    android:textColor="@android:color/black"
+                    android:padding="14dp"
+                    android:layout_marginBottom="7dp"
+                    android:elevation="2dp" />
+
+                <TextView
+                    android:id="@+id/textMedianLeadTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/median_lead_time_placeholder"
+                    android:textSize="15sp"
+                    android:background="@color/resultBlue"
+                    android:textColor="@android:color/white"
+                    android:padding="14dp"
+                    android:layout_marginBottom="7dp"
+                    android:elevation="2dp" />
+
+                <TextView
+                    android:id="@+id/textModeLeadTime"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/mode_lead_time_placeholder"
+                    android:textSize="15sp"
+                    android:background="@color/resultPurple"
+                    android:textColor="@android:color/white"
+                    android:padding="14dp"
+                    android:layout_marginBottom="7dp"
+                    android:elevation="2dp" />
+
+                <TextView
+                    android:id="@+id/textLifetimeRisk"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/risk_of_cancer_placeholder"
+                    android:textSize="15sp"
+                    android:background="@color/resultRed"
+                    android:textColor="@android:color/white"
+                    android:padding="14dp"
+                    android:layout_marginBottom="7dp"
+                    android:elevation="2dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Chart Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardElevation="3dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="@android:color/white">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/lead_time_density_curve"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/teal_700"
+                    android:layout_marginBottom="13dp" />
+
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/leadTimeChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:background="@android:color/white"
+                    android:elevation="2dp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Grant Acknowledgment Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardElevation="3dp"
+            app:cardCornerRadius="14dp"
+            app:cardBackgroundColor="#FFF3E0">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/grant_acknowledgment"
+                    android:textSize="13sp"
+                    android:textColor="#A67C52"
+                    android:gravity="center"/>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

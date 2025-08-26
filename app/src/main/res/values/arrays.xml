@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="cancer_site_array">
+        <item>Breast (0)</item>
+        <item>Lung (1)</item>
+        <!-- Add more as needed for your use case -->
+    </string-array>
+</resources>

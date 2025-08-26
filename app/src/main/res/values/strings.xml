@@ -1,0 +1,42 @@
+<resources>
+    <!-- App and General Strings -->
+    <string name="app_name">Cancer Screening Optimizer</string>
+
+    <!-- Header -->
+    <string name="header_title">Find Optimal First Screening Time for Cancer</string>
+
+    <!-- Input Parameters Card -->
+    <string name="input_parameters">Input Parameters</string>
+    <string name="cancer_site">Cancer Site</string>
+    <string name="cancer_risk_label">Cancer Risk (1=Low, 5=High)</string>
+    <string name="risk_level">Risk Level: %1$d</string>
+    <string name="risk_level_3">Risk Level: 3</string>
+    <string name="gender">Gender</string>
+    <string name="male">Male (0)</string>
+    <string name="female">Female (1)</string>
+    <string name="current_age">Current Age (years)</string>
+    <string name="hint_enter_age">Enter age (≥40)</string>
+    <string name="target_incidence_probability">Target Incidence Probability (0-1)</string>
+    <string name="hint_enter_probability">Enter probability (e.g., 0.15)</string>
+    <string name="calculate_optimal_screening_age">Submit</string>
+
+    <!-- Results Card (round value to 2 decimals 2f, if you want to change to 3 or 4,just change the number before f, ex. 2f to 4f)-->
+    <string name="results">Results</string>
+    <string name="first_exam_age">First Exam Age: %1$.2f</string>
+    <string name="first_exam_age_placeholder">First Exam Age: —</string>
+    <string name="overdiagnosis_probability">Overdiagnosis Probability: %1$.2f</string>
+    <string name="overdiagnosis_probability_placeholder">Overdiagnosis Probability: —</string>
+    <string name="median_lead_time">Median Lead Time: %1$.2f</string>
+    <string name="median_lead_time_placeholder">Median Lead Time: —</string>
+    <string name="mode_lead_time">Mode Lead Time: %1$.2f</string>
+    <string name="mode_lead_time_placeholder">Mode Lead Time: —</string>
+    <string name="risk_of_cancer">Risk of Cancer: %1$.2f</string>
+    <string name="risk_of_cancer_placeholder">Risk of Cancer: —</string>
+
+    <!-- Chart Card -->
+    <string name="lead_time_density_curve">Lead Time Density Curve</string>
+    <string name="lead_time_pdf">Lead Time PDF</string>
+
+    <!-- Grant Acknowledgment -->
+    <string name="grant_acknowledgment">Research Partially Supported by NIH grant CA-242482</string>
+</resources>
